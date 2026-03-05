@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <meta name="viewport"
+      content="width=device-width,initial-scale=1.0">
+    <title>Sweet Cake Shop</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+    <h1>BAKING FROM THE HEART 🤍</h1>
+     
+   
+   
+    <div class="cart">
+        Cart 🛒 (<span id="cart-count">0</span>)
+        <p>Total: ₹<span id="total">0</span></p>
+        <button id="place-order">Place order</button>
+    </div>
+
+   
+</header>
+<div>
+<img src="kb.jpeg" class="bliss" alt="blz">
+<div class="call-info">
+    📞 CALL ME FOR MORE DETAILS: 8056862946
+</div>
+
+
+</div>
+</div>
+<br>
+<hr>
+
+<h1 class="title"> SELECT CATEGORY</h1>
+
+
+
+
+
+<div class="category-container">
+      <div class="category" onclick="showFlavour('cake')">CAKE</div>
+      
+    
+      
+     
+      <div class="category" onclick="showFlavour('cupcakes')">CUP CAKES</div>
+      
+      <div class="category" onclick="showFlavour('jarcakes')">JAR CAKES</div>
+      
+      <div class="category" onclick="showFlavour('cakepie')">CAKES</div>
+     
+      <div class="category" onclick="showFlavour('icecake')">ICE CREAM CAKE</div>
+      
+      <div class="category" onclick="showFlavour('dreamcake')">DREAM CAKE</div>
+      
+      
+</div>
+
+<!-- <section class="cake-container"> -->
+
+      <div id="cake" class="flavour-container">
+            
+
+<div class="cake-card" id="chocock">
+        <img src="chocolate.webp" alt="Chocolate Cake">
+        <h3>Chocolate Cake</h3>
+        <p>₹450</p>
+        <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card" id="stw">
+        <img src="strawberry-cake.jpg" alt="Strawberry Cake">
+        <h3>Strawberry Cake</h3>
+        <p>₹450</p>
+        <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card" id="vn">
+        <img src="vanilla-cake-.jpg" alt="Vanilla Cake">
+        <h3>Vanilla Cake</h3>
+        <p>₹350</p>
+        <button onclick="addToCart(400)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="red-velvet-cake.jpg" alt="redvelvet">
+         <h3>Redvelvet Cake</h3>
+         <p>₹450</p>
+          <button  onclick="addToCart(450)">Add to Cart</button>
+    </div>
+    <div class="cake-card">
+         <img src="rainbowcake.jpg" alt="rainbowcake">
+         <h3>Rainbow Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="classic-truffle.webp" alt="trufflecake">
+         <h3>Choco Truffle Cake</h3>
+         <p>₹550</p>
+          <button onclick="addToCart(550)">Add to Cart</button>
+    </div>
+
+
+    <div class="cake-card">
+         <img src="blackforest.jpg" alt="blackforest">
+         <h3>Blackforest Cake</h3>
+         <p>₹350</p>
+          <button onclick="addToCart(350)">Add to Cart</button>
+    </div>
+
+    
+    <div class="cake-card">
+         <img src="White-Forest-scaled.jpg" alt="whiteforest">
+         <h3>whiteforest Cake</h3>
+         <p>₹350</p>
+          <button onclick="addToCart(350)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="biscoff.jpg" alt="biscoff">
+         <h3>Biscoff Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="pistachio.jpg" alt="pistachio">
+         <h3>Pistachio Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="blackcurrent.jpg" alt="blackcurrent cake">
+         <h3>Black current Cake</h3>
+         <p>₹300</p>
+          <button onclick="addToCart(300)">Add to Cart</button>
+    </div>
+
+
+    <div class="cake-card">
+         <img src="rasamalai.jpg" alt="rasamalai cake">
+         <h3> Rasamalai Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="fruit.jpg" alt="fruit cake">
+         <h3>Fruit Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="victoria-sponge.jpg" alt="victoria cake">
+         <h3>Victoria-Sponge Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="lemon.jpg" alt="lemon cake">
+         <h3>Lemon Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="pinaapple.jpeg" alt=" pinaapple">
+         <h3> pineapple Cake</h3>
+         <p>₹550</p>
+          <button onclick="addToCart(550)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="mango.jpg" alt="mango">
+         <h3>Mango Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="blueberry.jpg" alt="blueberry">
+         <h3>Blueberry Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="coconut.jpg" alt="coconut cake">
+         <h3>Coconut Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="carrot.jpg" alt="carrot cake">
+         <h3>Carrot Cake</h3>
+         <p>₹550</p>
+          <button onclick="addToCart(550)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="coffee.jpg" alt="coffee cake">
+         <h3>Coffee Cake</h3>
+         <p>₹550</p>
+          <button onclick="addToCart(550)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="genoise.jpg" alt=" genoise cake">
+         <h3>Genoise Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="tiramisu.jpg" alt=" tiramisu">
+         <h3>Tiramisu Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="hazelnut.jpg" alt="hazelnut cake">
+         <h3>Hazelnut Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="FerreroRocherChocolateCake.webp" alt="Ferrerorocher cake">
+         <h3>Ferrero rocher Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="kitkat.jpg" alt="kitkat cake">
+         <h3>Kitkat Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="jelly.jpg" alt="jellycat cake">
+         <h3>Jellycat Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+     <div class="cake-card">
+         <img src="waffle.jpg" alt="waffle cake">
+         <h3>Waffle Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="banana.jpg" alt="banana cake">
+         <h3>Banana Cake</h3>
+         <p>₹400</p>
+          <button onclick="addToCart(400)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="chiffon.jpg" alt="chiffon cake">
+         <h3>Chiffon Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="oreo.jpg" alt="oreo cake">
+         <h3>Oreo Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="melon.jpg" alt="melon cake">
+         <h3>Watermelon Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="unicorn.webp" alt="unicorn cake">
+         <h3>Unicorn Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="pumpkin.jpg" alt="pumpkin cake">
+         <h3>Pumpkin Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="orange.jpg" alt="orange cake">
+         <h3>Orange Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="blackberry.jpg" alt="blackberry cake">
+         <h3>Black berry Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="rasp.jpg" alt="raspberry cake">
+         <h3>Raspberry Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="cherry.jpg" alt="cherry cake">
+         <h3>Cherry Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="dairymilk.jpg" alt="dairymilk cake">
+         <h3>Dairymilk Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="gulkand.jpg" alt="gulkand cake">
+         <h3>Gulkand Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="gulab.jpg" alt="gulab cake">
+         <h3>Gulab Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="cookie.jpg" alt="cookie cake">
+         <h3>Cookie Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="cheese.jpg" alt="cheese cake">
+         <h3>Cheese Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="jackfruit.jpg" alt="jackfruit cake">
+         <h3>Jackfruit Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+
+    <div class="cake-card">
+         <img src="pome.jpg" alt="pomegranet cake">
+         <h3>Pomegranet Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="marsh.jpg" alt="marsh cake">
+         <h3>Marshmallow Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="pista.jpg" alt="pista cake">
+         <h3>Pista Cake</h3>
+         <p>₹450</p>
+          <button onclick="addToCart(450)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="almond.jpg" alt="almond cake">
+         <h3>Almond Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="grape.jpg" alt="grape cake">
+         <h3>Grape Cake</h3>
+         <p>₹400</p>
+          <button onclick="addToCart(400)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="dark.jpg" alt="dark cake">
+         <h3>Dark chocolate Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="nuts.jpg" alt="nuts">
+         <h3>Nuts Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="raff.jpg" alt="raffallo cake">
+         <h3>Raffaello Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="3 choco.jpg" alt="triple cake">
+         <h3>Triple chocolate Cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="avocado.jpg" alt="avocado cake">
+         <h3>Avocado Cake</h3>
+         <p>₹500</p>
+          <button onclick="addToCart(500)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="snickers.jpg" alt="snickers">
+         <h3>Snickers Cake</h3>
+         <p>₹550</p>
+          <button onclick="addToCart(550)">Add to Cart</button>
+    </div>
+
+
+      </div>
+
+    
+
+    
+
+
+
+   
+   
+<div id="cupcakes" class="flavour-container">
+
+     <div class="cake-card">
+         <img src="cck.webp" alt="cck">
+         <h3>Choco cup cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="sck.jpg" alt="sck">
+         <h3>Strawberry cup cake</h3>
+         <p>₹40</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="mack.jpg" alt="mack">
+         <h3>Mango cup cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="vck.jpg" alt="vck">
+         <h3>Venilla cup cake</h3>
+         <p>₹40</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="bck.jpg" alt="bck">
+         <h3>Butterscotch cup cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="pck.jpg" alt="pck">
+         <h3>pistachio cup cake</h3>
+         <p>₹60</p>
+          <button onclick="addToCart(60)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="rck.jpg" alt="rck">
+         <h3>Red velvet cup cake</h3>
+         <p>₹40</p>
+          <button onclick="addToCart(40)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="ock.jpg" alt="ock">
+         <h3>Oreo cup cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="bcck.jpg" alt="bcck">
+         <h3>Banana cup cake</h3>
+         <p>₹40</p>
+          <button onclick="addToCart(40)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="ccck.jpg" alt="ccck">
+         <h3>Cotton candy cup cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="ick.jpg" alt="ick">
+         <h3>Ice cream cup cake</h3>
+         <p>₹60</p>
+          <button onclick="addToCart(60)">Add to Cart</button>
+    </div>
+</div>
+
+<div id="jarcakes" class="flavour-container">
+
+ <div class="cake-card">
+         <img src="chocojar.jpg" alt="cjar">
+         <h3>Choco jar </h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="venilla.jpg" alt="vjr">
+         <h3>Venilla jar </h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="strw jar.jpg" alt="strw">
+         <h3>Strawberry jar</h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="butterstochjar.jpg" alt="butterstochjar">
+         <h3>Butterscotch jar</h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+     
+     <div class="cake-card">
+         <img src="pjar.jpg" alt="pistajar">
+         <h3>Pistachio jar</h3>
+         <p>₹180</p>
+          <button onclick="addToCart(180)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="bisscoffjar.jpg" alt="biscoffjar">
+         <h3>Biscoff jar</h3>
+         <p>₹150</p>
+          <button onclick="addToCart(150)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="butterstochjar.jpg" alt="butterstochjar">
+         <h3>Butterscotch jar</h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="jargulkand.jpg" alt="gulkandjar">
+         <h3> Gulkand jar</h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="mangojar.jpg" alt="mango">
+         <h3>Mango jar</h3>
+         <p>₹100</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="trijar.jpg" alt="trijar">
+         <h3>Triple chocolate jar</h3>
+         <p>₹160</p>
+          <button onclick="addToCart(100)">Add to Cart</button>
+    </div></div>
+
+    <div id="cakepie" class="flavour-container">
+
+ <div class="cake-card">
+         <img src="cp.jpg" alt="ccake">
+         <h3>Chocolate cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+    <div class="cake-card">
+         <img src="sp.jpg" alt="scake">
+         <h3>Strawberry cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="vp.jpg" alt="vcake">
+         <h3>Venilla cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="bfp.jpg" alt="bfcake">
+         <h3>Black forest  cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="wfp.jpg" alt="wfcake">
+         <h3>White forest cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="bp.jpg" alt="bpcake">
+         <h3>Butterscotch cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="pp.jpg" alt="ppcake">
+         <h3>Pistachio cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="rp.jpg" alt="rpcake">
+         <h3>Redvelvet cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="tp.jpg" alt="tpcake">
+         <h3>Triple chocolate cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+
+
+      <div class="cake-card">
+         <img src="mp.jpg" alt="mpcake">
+         <h3>Mango cake</h3>
+         <p>₹50</p>
+          <button onclick="addToCart(50)">Add to Cart</button>
+    </div>
+    </div>
+
+    <div id="icecake" class="flavour-container">
+      <div class="cake-card">
+         <img src="cic.jpg" alt="ciccake">
+         <h3>choco ice cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+
+       <div class="cake-card">
+         <img src="sic.jpg" alt="siccake">
+         <h3>Strawberry ice cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+       <div class="cake-card">
+         <img src="bic.jpg" alt="biccake">
+         <h3>Butterscotch ice cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+       <div class="cake-card">
+         <img src="blic.jpg" alt="bliccake">
+         <h3>Black current ice cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+       <div class="cake-card">
+         <img src="ctic.jpg" alt="cticcake">
+         <h3>cotton ice cream cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+       <div class="cake-card">
+         <img src="mic.jpg" alt="miccake">
+         <h3>Mango ice cream cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+       <div class="cake-card">
+         <img src="ckic.jpg" alt="ckiccake">
+         <h3>Cookie ice cream cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div>
+
+       <div class="cake-card">
+         <img src="redic.jpg" alt="redic">
+         <h3>red ice cream cake</h3>
+         <p>₹600</p>
+          <button onclick="addToCart(600)">Add to Cart</button>
+    </div></div>
+
+    <div id="dreamcake" class="flavour-container">
+      <div class="cake-card">
+         <img src="dk.jpg" alt="cdk">
+         <h3>Chocolate dream cake</h3>
+         <p>₹800</p>
+          <button onclick="addToCart(800)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="tdk.jpg" alt="tdk">
+         <h3>Triple choco dream cake</h3>
+         <p>₹900</p>
+          <button onclick="addToCart(900)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="rdk.jpg" alt="rdk">
+         <h3>Red velvet dream cake</h3>
+         <p>₹800</p>
+          <button onclick="addToCart(800)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="pdk.jpg" alt="pdk">
+         <h3>Pistachio dream cake</h3>
+         <p>₹950</p>
+          <button onclick="addToCart(950)">Add to Cart</button>
+    </div>
+    <div class="cake-card">
+         <img src="bdk.jpg" alt="bdk">
+         <h3>Biscoff dream cake</h3>
+         <p>₹900</p>
+          <button onclick="addToCart(900)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="mdk.jpg" alt="mdk">
+         <h3>Mango dream  cake</h3>
+         <p>₹800</p>
+          <button onclick="addToCart(800)">Add to Cart</button>
+    </div>
+
+     <div class="cake-card">
+         <img src="ddk.webp" alt="ddk">
+         <h3>Dark choco dream cake</h3>
+         <p>₹900</p>
+          <button onclick="addToCart(900)">Add to Cart</button>
+    </div>
+
+    </div>
+
+   
+
+    
+
+
+
+
+
+   
+
+
+
+
+</section>
+<br>
+<br>
+<div>
+      <footer class="foot"><br>
+            <h5>MAIL ID:bbabieunab@gmail.com 
+            <br>
+            <br> LOCATION: PALLAVARAM,CHENNAI</h5>
+      <br></footer>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
